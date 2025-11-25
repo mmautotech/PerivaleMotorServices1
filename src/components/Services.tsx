@@ -19,6 +19,7 @@ import {
   Droplets,
 } from "lucide-react";
 import { Card } from "./ui/card";
+import ArticleSerpentineBeltsReplacement from "./articles/ArticleSerpentineBeltsReplacement";
 
 interface ServicesProps {
   limit?: number; // Optional: Show limited services for previews
@@ -91,6 +92,22 @@ export function Services({ limit }: ServicesProps) {
         "Gear Engagement Testing",
       ],
     },
+
+    {
+      icon: Cpu,
+      title: "Engine Repairs & Replacement",
+      description:
+        "Expert engine repairs and replacement in Perivale. Services include new motor in car, engine diagnostics, and new car engine cost estimates for petrol, diesel, and hybrid vehicles.",
+      features: [
+        "Engine Diagnostics",
+        "New Motor in Car",
+        "New Car Engine Cost",
+        "Engine Replacement",
+        "Mechanical Car Services"
+      ],
+    },
+
+
     {
       icon: Droplets,
       title: "Cambelt & Water Pump",
@@ -159,6 +176,46 @@ export function Services({ limit }: ServicesProps) {
         "Fast and reliable breakdown recovery and roadside assistance.",
       features: ["Local Pickup", "Emergency Recovery", "Safe Transport"],
     },
+    {
+      icon: AlignCenter,
+      title: "Wheel Alignment Service",
+      description:
+        "Precision wheel alignment to ensure smooth driving, even tyre wear, and optimal handling. We offer wheel alignment for lowered cars and full 4-wheel alignment in Perivale, Greenford, and surrounding areas.",
+      features: [
+        "4-Wheel Alignment",
+        "Steering Adjustment",
+        "Tyre Balancing",
+        "Alignment for Car Price",
+        "Wheel Alignment for Lowered Cars"
+      ],
+    },
+    {
+      icon: Battery,
+      title: "Tyre Repair & Replacement",
+      description:
+        "Professional car tyre repair and replacement services, including puncture repair, cost of tyre repair, and car tyre puncture repair cost. High-quality tyres fitted by experienced technicians.",
+      features: [
+        "Car Tyre Repair",
+        "Tyre Replacement",
+        "Car Tyre Puncture Repair Cost",
+        "How Much to Repair Car Tyre Puncture",
+        "Balancing & Rotation"
+      ],
+    },
+    {
+      icon: Wrench,
+      title: "Tyre & Wheel Services",
+      description:
+        "Comprehensive tyre and wheel services including inspection, replacement, balancing, and wheel bearing checks. Affordable maintenance cost of car and full tyre service available in Perivale and Greenford.",
+      features: [
+        "Wheel Bearing Replacement Cost",
+        "Tyre & Wheel Check",
+        "Car Tyre Puncture Repair",
+        "Tyre Alignment Service",
+        "Mechanical Car Services"
+      ],
+    },
+
   ];
 
   // ✅ If a limit is passed, only show that many services (used for homepage)
@@ -176,8 +233,7 @@ export function Services({ limit }: ServicesProps) {
             Comprehensive Auto Care Solutions
           </h2>
           <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-            From routine maintenance to complex repairs, we offer a full range
-            of services to keep your vehicle in top condition.
+            From routine maintenance to complex repairs, we offer a full range of services to keep your vehicle in top condition in Perivale, Greenford, UB6 7PP.
           </p>
         </div>
 

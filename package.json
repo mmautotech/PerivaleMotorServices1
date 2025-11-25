@@ -1,5 +1,5 @@
 {
-      "name": "Perivale Motor Services Website",
+      "name": "perivale-motor-services-1",
       "version": "0.1.0",
       "private": true,
       "dependencies": {
@@ -39,9 +39,10 @@
             "react": "^18.3.1",
             "react-day-picker": "^8.10.1",
             "react-dom": "^18.3.1",
+            "react-helmet": "^6.1.0",
             "react-hook-form": "^7.55.0",
             "react-resizable-panels": "^2.1.7",
-            "react-router-dom": "^7.9.4",
+            "react-router-dom": "^7.9.6",
             "recharts": "^2.15.2",
             "sonner": "^2.0.3",
             "tailwind-merge": "*",
@@ -51,8 +52,10 @@
             "@types/node": "^20.10.0",
             "@types/react": "^19.2.2",
             "@types/react-dom": "^19.2.2",
+            "@types/react-helmet": "^6.1.11",
             "@types/react-router-dom": "^5.3.3",
             "@vitejs/plugin-react-swc": "^3.10.2",
+            "sitemap": "^9.0.0",
             "typescript": "^5.9.3",
             "vite": "6.3.5"
       },

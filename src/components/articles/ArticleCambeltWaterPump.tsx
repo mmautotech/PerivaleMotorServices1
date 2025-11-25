@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import TimingBelt from '../../assets/Blog/TimingBelt.jpg';
+import TimingBelt from '../../../public/assets/Blog/TimingBelt.jpg';
 
 interface ArticleCambeltWaterPumpProps {
     onBack: () => void;
@@ -61,6 +61,39 @@ export function ArticleCambeltWaterPump({
                 <li>Comprehensive timing system check</li>
                 <li>Manufacturer warranty included</li>
             </ul>
+
+            {/* ⭐ NEW KEYWORD SECTION WITH POINTS ⭐ */}
+            <h2>How Much Does Engine Belt Replacement Cost in the UK?</h2>
+            <p>
+                One of the most common questions drivers ask is,{" "}
+                <strong>“How much does engine belt replacement cost in the UK?”</strong>
+                Below is a clear cost breakdown to help you understand what to expect:
+            </p>
+
+            <ul className="list-disc pl-6 space-y-2 text-gray-700">
+                <li>
+                    <strong>Cambelt (Timing Belt) Replacement:</strong> Typically between{" "}
+                    <strong>£300 – £650</strong> depending on vehicle make and model.
+                </li>
+                <li>
+                    <strong>Cambelt + Water Pump Replacement:</strong> Usually{" "}
+                    <strong>£400 – £850</strong>, which is recommended to avoid future labour costs.
+                </li>
+                <li>
+                    <strong>What Affects the Cost:</strong> Engine size, labour time,
+                    parts quality, and manufacturer requirements.
+                </li>
+                <li>
+                    <strong>Best Value:</strong> Replacing both together saves money and prevents
+                    overheating or coolant leaks.
+                </li>
+            </ul>
+
+            <p>
+                At Perivale Motor Services, we use only high-quality OEM or equivalent parts and
+                offer transparent pricing with no hidden charges.
+            </p>
+            {/* ⭐ END UPDATED SECTION ⭐ */}
 
             <h2>Why Choose Perivale Motor Services?</h2>
             <p>

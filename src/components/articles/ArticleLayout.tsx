@@ -1,7 +1,14 @@
+import React from 'react';
 import { Calendar, Clock, ArrowLeft, Tag } from 'lucide-react';
 import { Button } from '../ui/button';
 import { ImageWithFallback } from '../figma/ImageWithFallback';
 import { Card } from '../ui/card';
+
+export interface RelatedArticle {
+  title: string;
+  excerpt: string;
+  slug: string;
+}
 
 interface ArticleLayoutProps {
   title: string;
@@ -10,11 +17,7 @@ interface ArticleLayoutProps {
   readTime: string;
   image: string;
   content: React.ReactNode;
-  relatedArticles?: Array<{
-    title: string;
-    excerpt: string;
-    slug: string;
-  }>;
+  relatedArticles?: RelatedArticle[];
   onBack: () => void;
   onArticleClick: (slug: string) => void;
 }
@@ -45,6 +48,7 @@ export function ArticleLayout({
           <button
             onClick={onBack}
             className="flex items-center gap-2 text-gray-600 hover:text-red-600 transition-colors"
+            aria-label="Back to blog"
           >
             <ArrowLeft className="h-5 w-5" />
             Back to Blog
@@ -85,20 +89,19 @@ export function ArticleLayout({
           <h1 className="mb-8 text-3xl md:text-4xl lg:text-5xl">{title}</h1>
 
           {/* Content */}
-          <div className="prose prose-lg max-w-none">
-            {content}
-          </div>
+          <div className="prose prose-lg max-w-none">{content}</div>
 
           {/* CTA Section */}
           <div className="mt-12 p-8 bg-red-600 rounded-xl text-white">
-            <h3 className="mb-4 text-white">Need Professional Service?</h3>
-            <p className="mb-6 text-red-50">
+            <h3 className="mb-4 text-white text-xl font-semibold">Need Professional Service?</h3>
+            <p className="mb-6 text-red-100">
               Our expert technicians are ready to help with all your vehicle maintenance and repair needs.
             </p>
             <Button
               type="button"
               onClick={openWhatsApp}
               className="bg-white text-red-600 hover:bg-gray-100 w-full md:w-auto"
+              aria-label="Book appointment via WhatsApp"
             >
               Book Your Appointment
             </Button>
@@ -106,17 +109,18 @@ export function ArticleLayout({
         </article>
 
         {/* Related Articles */}
-        {relatedArticles && relatedArticles.length > 0 && (
+        {relatedArticles?.length ? (
           <div className="mt-12">
-            <h3 className="mb-6">Related Articles</h3>
+            <h3 className="mb-6 text-2xl font-semibold">Related Articles</h3>
             <div className="grid md:grid-cols-2 gap-6">
-              {relatedArticles.map((article, index) => (
+              {relatedArticles.map((article) => (
                 <Card
-                  key={index}
+                  key={article.slug}
                   className="p-6 hover:shadow-xl transition-shadow cursor-pointer"
                   onClick={() => onArticleClick(article.slug)}
+                  aria-label={`Read related article: ${article.title}`}
                 >
-                  <h4 className="mb-3 hover:text-red-600 transition-colors">
+                  <h4 className="mb-3 hover:text-red-600 transition-colors text-lg font-medium">
                     {article.title}
                   </h4>
                   <p className="text-gray-600">{article.excerpt}</p>
@@ -124,7 +128,7 @@ export function ArticleLayout({
               ))}
             </div>
           </div>
-        )}
+        ) : null}
       </div>
     </div>
   );

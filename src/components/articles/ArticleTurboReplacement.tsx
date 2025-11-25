@@ -1,7 +1,7 @@
 import React from "react";
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import TurboImg from '../../assets/Blog/Turbo.jpg';
+import TurboImg from '../../../public/assets/Blog/Turbo.jpg';
 
 interface ArticleTurboProps {
     onBack: () => void;

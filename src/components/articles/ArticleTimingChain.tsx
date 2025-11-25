@@ -1,7 +1,7 @@
 import React from "react";
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import TimingChainImg from '../../assets/Blog/Timing chain.jpg';
+import TimingChainImg from '../../../public/assets/Blog/Timing-chain.jpg';
 
 interface ArticleTimingChainProps {
     onBack: () => void;
@@ -71,7 +71,7 @@ export function ArticleTimingChain({ onBack, onArticleClick }: ArticleTimingChai
             date="October 28, 2025"
             category="Engine Services"
             readTime="5 min read"
-            image={TimingChainImg}
+            image="/assets/Blog/Timing-chain.jpg"
             content={content}
             relatedArticles={relatedArticles}
             onBack={onBack}

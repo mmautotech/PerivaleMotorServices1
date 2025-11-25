@@ -1,7 +1,7 @@
 import React from "react";
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import WheelImg from '../../assets/Blog/Wheel.jpg';
+import WheelImg from '../../../public/assets/Blog/Wheel.jpg';
 
 interface ArticleWheelAlignmentProps {
     onBack: () => void;

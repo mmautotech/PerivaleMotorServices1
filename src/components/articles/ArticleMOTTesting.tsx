@@ -1,7 +1,7 @@
 import React from "react";
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import MOTImg from '../../assets/Blog/MOT.jpg';
+import MOTImg from '../../../public/assets/Blog/MOT.jpg';
 
 interface ArticleMOTTestingProps {
     onBack: () => void;

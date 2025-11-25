@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Main Pages -->
+  <url>
+    <loc>https://perivalemotorservices.com/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://perivalemotorservices.com/about</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://perivalemotorservices.com/services</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://perivalemotorservices.com/contact</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://perivalemotorservices.com/blog</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Article / Service Detail Pages -->
+  <url><loc>https://perivalemotorservices.com/blog/diagnostics</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/mot</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/repairs</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/tyres</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/brakes</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/engine-replacement</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/timing-belt</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/timing-chain</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/gearbox-transmission</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/full-service</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/interim-service</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/major-service</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/exhaust</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/turbo</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/vehicle-recovery</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/wheel-alignment</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/clutch-replacement</loc></url>
+  <url><loc>https://perivalemotorservices.com/blog/air-conditioning</loc></url>
+   <url><loc>https://perivalemotorservices.com/blog/serpentine-belts-replacement</loc></url>
+</urlset>

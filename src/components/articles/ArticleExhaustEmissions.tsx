@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import Exhaust from '../../assets/Blog/Exhaust.jpg';
+import Exhaust from '../../../public/assets/Blog/Exhaust.jpg';
 
 interface ArticleExhaustProps {
     onBack: () => void;

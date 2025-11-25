@@ -2,7 +2,6 @@ import { Button } from './ui/button';
 import { CheckCircle } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import '../declarations.d.ts';
-import heroImage from '../assets/Hero.jpg';
 
 export function Hero() {
   const openWhatsApp = () => {
@@ -73,7 +72,7 @@ export function Hero() {
           <div className="relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <ImageWithFallback
-                src={heroImage}
+                src='/assets/Hero.jpg'
                 alt="Professional mechanics at work"
                 className="w-full h-[500px] object-cover"
               />

@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import MajorServiceImg from '../../assets/Blog/3.jpg';
+import MajorServiceImg from '../../../public/assets/Blog/3.jpg';
 
 interface ArticleMajorServiceProps {
     onBack: () => void;

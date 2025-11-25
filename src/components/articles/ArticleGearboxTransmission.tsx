@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import Gearbox from '../../assets/Blog/Gearbox.jpg';
+import Gearbox from '../../../public/assets/Blog/Gearbox.jpg';
 
 interface ArticleGearboxProps {
     onBack: () => void;

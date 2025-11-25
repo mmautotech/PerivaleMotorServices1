@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import Clutch from '../../assets/Blog/Clutch.jpg';
+import Clutch from '../../../public/assets/Blog/Clutch.jpg';
 
 interface ArticleClutchReplacementProps {
     onBack: () => void;

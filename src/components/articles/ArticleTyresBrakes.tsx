@@ -1,7 +1,7 @@
 import React from "react";
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import BrakesImg from '../../assets/Blog/Brakes.jpg';
+import BrakesImg from '../../../public/assets/Blog/Brakes.jpg';
 
 interface ArticleTyresBrakesProps {
     onBack: () => void;

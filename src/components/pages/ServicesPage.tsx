@@ -2,9 +2,10 @@ import { Services } from "../Services";
 import { CheckCircle, Phone, Calendar } from "lucide-react";
 import { Button } from "../ui/button";
 import { Card } from "../ui/card";
+import { Helmet } from "react-helmet"; // ✅ SEO
+import { Link } from "react-router-dom";
 
 export function ServicesPage() {
-  // 🔗 Use the same reference list from your Services component
   const allServices = [
     "MOT Testing",
     "Full Service",
@@ -99,8 +100,31 @@ export function ServicesPage() {
     "Customer waiting area with WiFi",
   ];
 
+  const openWhatsApp = () => {
+    window.open(
+      "https://api.whatsapp.com/message/DSTM3QAEEC2IO1?autoload=1&app_absent=0",
+      "_blank"
+    );
+  };
+
   return (
     <>
+      {/* ✅ SEO META TAGS */}
+      <Helmet>
+        <title>
+          Services | Perivale Motor Services 1 - Perivale, Greenford, UB6 7PP
+        </title>
+        <meta
+          name="description"
+          content="From routine maintenance to complex repairs, Perivale Motor Services 1 in Perivale, Greenford, UB6 7PP provides MOT, car servicing, repairs, and expert automotive care."
+        />
+        <meta
+          name="keywords"
+          content="Perivale garage, Greenford car service, UB6 7PP repairs, MOT Perivale, car maintenance, vehicle servicing, auto repair"
+        />
+        <meta name="robots" content="index, follow" />
+      </Helmet>
+
       {/* HERO SECTION */}
       <section className="bg-gradient-to-br from-gray-50 to-white py-16 lg:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -112,7 +136,8 @@ export function ServicesPage() {
           </h1>
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
             From regular maintenance to complex repairs, Perivale Motor Services
-            offers everything you need to keep your car running smoothly.
+            offers everything you need to keep your car running smoothly in
+            Perivale, Greenford, UB6 7PP.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <a href="tel:02031504243">
@@ -124,12 +149,11 @@ export function ServicesPage() {
             <Button
               variant="outline"
               className="border-black text-black hover:bg-gray-50 px-8 py-6"
-              onClick={() => window.open("https://api.whatsapp.com/message/DSTM3QAEEC2IO1?autoload=1&app_absent=0")}
+              onClick={openWhatsApp}
             >
               <Calendar className="h-5 w-5 mr-2" />
               Schedule Online
             </Button>
-
           </div>
         </div>
       </section>
@@ -182,7 +206,7 @@ export function ServicesPage() {
               Service Guarantee
             </span>
             <h2 className="mt-2 text-3xl lg:text-4xl mb-6 font-semibold">
-              Why Choose Perivale Motor Services?
+              Why Choose Perivale Motor <br /> Services 1?
             </h2>
             <p className="text-lg text-gray-600 mb-8">
               We’re committed to quality workmanship, transparent pricing, and
@@ -200,32 +224,24 @@ export function ServicesPage() {
           </div>
 
           <Card className="p-8 bg-gradient-to-br from-red-600 to-red-700 text-white">
-            <h3 className="mb-6 text-white font-semibold">
-              Service Pricing Promise
-            </h3>
+            <h3 className="mb-6 text-white font-semibold">Service Pricing Promise</h3>
             <div className="space-y-6">
               <div>
-                <h4 className="mb-2 text-white font-medium">
-                  Transparent Pricing
-                </h4>
+                <h4 className="mb-2 text-white font-medium">Transparent Pricing</h4>
                 <p className="text-red-100">
                   We provide detailed quotes before starting any work. No hidden
                   fees or surprises.
                 </p>
               </div>
               <div>
-                <h4 className="mb-2 text-white font-medium">
-                  Price Match Guarantee
-                </h4>
+                <h4 className="mb-2 text-white font-medium">Price Match Guarantee</h4>
                 <p className="text-red-100">
                   Found a lower quote? We'll match it — ensuring you always get
                   the best value.
                 </p>
               </div>
               <div>
-                <h4 className="mb-2 text-white font-medium">
-                  12-Month Warranty
-                </h4>
+                <h4 className="mb-2 text-white font-medium">12-Month Warranty</h4>
                 <p className="text-red-100">
                   All our work is covered by a comprehensive 12-month parts and
                   labour warranty.
@@ -233,12 +249,7 @@ export function ServicesPage() {
               </div>
               <Button
                 className="w-full bg-white text-red-600 hover:bg-gray-100 mt-4"
-                onClick={() =>
-                  window.open(
-                    "https://api.whatsapp.com/message/DSTM3QAEEC2IO1?autoload=1&app_absent=0",
-                    "_blank"
-                  )
-                }
+                onClick={openWhatsApp}
               >
                 Request a Quote
               </Button>
@@ -254,8 +265,8 @@ export function ServicesPage() {
             Ready to Book Your Service?
           </h2>
           <p className="text-xl mb-8 text-gray-400 max-w-2xl mx-auto">
-            Call us today or visit our workshop in Perivale. We're here to keep
-            your car performing at its best.
+            Call us today or visit our workshop in Perivale, Greenford, UB6 7PP.
+            We're here to keep your car performing at its best.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <a href="tel:02031504243">
@@ -267,11 +278,15 @@ export function ServicesPage() {
             <Button
               variant="outline"
               className="bg-red-600 hover:bg-red-700 text-white px-8 py-6"
-              onClick={() => window.open("https://maps.app.goo.gl/SsZJzP372QqsagAE8", "_blank")}
+              onClick={() =>
+                window.open(
+                  "https://maps.app.goo.gl/SsZJzP372QqsagAE8",
+                  "_blank"
+                )
+              }
             >
               Get Directions
             </Button>
-
           </div>
         </div>
       </section>

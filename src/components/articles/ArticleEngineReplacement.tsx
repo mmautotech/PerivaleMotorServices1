@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import Engine from '../../assets/Blog/Engine.jpg';
+import Engine from '../../../public/assets/Blog/Engine.jpg';
 
 interface ArticleEngineReplacementProps {
     onBack: () => void;
@@ -18,7 +18,8 @@ export function ArticleEngineReplacement({
                 <strong>Perivale Motor Services</strong> offers a complete{" "}
                 <strong>engine replacement service</strong> for petrol, diesel, and hybrid
                 vehicles. We supply and install reconditioned and new engines using OEM
-                components — restoring your vehicle to peak performance.
+                components — restoring your vehicle to peak performance. Get a clear idea
+                of <strong>new car engine cost</strong> with our upfront quotes before you commit.
             </p>
 
             <h2>When Should You Replace Your Engine?</h2>
@@ -48,7 +49,8 @@ export function ArticleEngineReplacement({
                 </li>
                 <li>
                     <strong>New Engines:</strong> Genuine OEM replacements for maximum performance
-                    and reliability.
+                    and reliability. Our team can also provide an estimate for{" "}
+                    <strong>new car engine cost</strong> so you know exactly what to expect.
                 </li>
             </ul>
 
@@ -56,7 +58,7 @@ export function ArticleEngineReplacement({
             <ul className="list-disc pl-6 space-y-2 text-gray-700">
                 <li>Qualified technicians with years of experience</li>
                 <li>OEM-quality or reconditioned engines with full warranty</li>
-                <li>Free diagnostics and upfront quotes</li>
+                <li>Free diagnostics and upfront quotes, including <strong>new car engine cost</strong></li>
                 <li>Fast turnaround without compromising quality</li>
             </ul>
 
@@ -70,7 +72,8 @@ export function ArticleEngineReplacement({
             <h2>Book Your Engine Replacement Consultation</h2>
             <p>
                 Schedule your consultation with our expert technicians and get your vehicle
-                running smoothly again.
+                running smoothly again. We will provide a full estimate, including{" "}
+                <strong>new car engine cost</strong>, to help you make an informed decision.
             </p>
         </div>
     );

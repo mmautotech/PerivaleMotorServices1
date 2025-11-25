@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import AC from '../../assets/Blog/AC.jpg';
+import AC from '../../../public/assets/Blog/AC.jpg';
 
 interface ArticleAirConditioningProps {
     onBack: () => void;

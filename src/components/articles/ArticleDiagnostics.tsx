@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import "../../declarations.d.ts";
-import Diagnotics from '../../assets/Blog/Diagnostics.jpg';
+import Diagnotics from '../../../public/assets/Blog/Diagnostics.jpg';
 
 interface ArticleDiagnosticsProps {
     onBack: () => void;

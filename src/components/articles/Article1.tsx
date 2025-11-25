@@ -1,6 +1,5 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import Image1 from '../../assets/Blog/1.jpg';
 
 interface Article1Props {
   onBack: () => void;
@@ -119,7 +118,7 @@ export function Article1({ onBack, onArticleClick }: Article1Props) {
       date="October 18, 2025"
       category="Maintenance Tips"
       readTime="5 min read"
-      image={Image1}
+      image="/assets/Blog/1.jpg"
       content={content}
       relatedArticles={relatedArticles}
       onBack={onBack}

@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import Full_Services from '../../assets/Blog/Full_Services.jpg';
+import Full_Services from '../../../public/assets/Blog/Full_Services.jpg';
 
 interface ArticleFullServiceProps {
     onBack: () => void;

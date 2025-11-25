@@ -1,43 +1,38 @@
+import { useNavigate } from "react-router-dom";
 import { Calendar, ArrowRight } from "lucide-react";
 import { Card } from "./ui/card";
 import { Button } from "./ui/button";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import "../declarations.d.ts";
-import Blog1 from "../assets/Blog/1.jpg";
-import Blog2 from "../assets/Blog/2.jpg";
-import Blog3 from "../assets/Blog/3.jpg";
-import DiagnosticsImg from "../assets/Blog/Diagnostics.jpg";
-import FullServicesImg from "../assets/Blog/Full_Services.jpg";
-import MOT from "../assets/Blog/MOT.jpg";
-import Clutch from "../assets/Blog/Clutch.jpg";
-import TimingChain from "../assets/Blog/Timing chain.jpg";
-import Turbo from "../assets/Blog/Turbo.jpg";
-import Engine from "../assets/Blog/Engine.jpg";
-import Gearbox from "../assets/Blog/Gearbox.jpg";
-import TimingBelt from "../assets/Blog/TimingBelt.jpg";
-import AC from "../assets/Blog/AC.jpg";
-import Exhaust from "../assets/Blog/Exhaust.jpg";
-import Brakes from "../assets/Blog/Brakes.jpg";
-import Wheel from "../assets/Blog/Wheel.jpg";
-import Vehicle_Recovery from "../assets/Blog/Vehicle_Recovery.jpg";
-import Major from "../assets/Blog/Major.jpg";
-import Air_Filter from "../assets/Blog/Air_Filter.jpg";
 
 interface BlogProps {
-  onArticleClick?: (slug: string) => void;
   searchTerm?: string;
+  onArticleClick?: (slug: string) => void;
 }
 
-export function Blog({ onArticleClick, searchTerm }: BlogProps) {
+
+export function Blog({ searchTerm }: BlogProps) {
+  const navigate = useNavigate(); // React Router navigation
+
   const blogPosts = [
-    // --- Main Articles ---
+    {
+      title: "Serpentine Belt Replacement & Maintenance",
+      excerpt:
+        "Learn how to identify wear on your serpentine belt, understand its importance, and when to replace it to avoid engine issues.",
+      date: "November 2025",
+      category: "serpentine-belt",
+      image: '/assets/Blog/Serpentine-belt.jpg',
+      readTime: "4 min read",
+      slug: "serpentine-belts-replacement",
+    },
+
     {
       title: "10 Signs Your Car Needs Immediate Attention",
       excerpt:
         "Learn to recognize the warning signs that indicate your vehicle requires professional inspection and repair.",
       date: "October 18, 2025",
       category: "Maintenance Tips",
-      image: Blog1,
+      image: '/assets/Blog/1.jpg',
       readTime: "5 min read",
       slug: "car-warning-signs",
     },
@@ -47,7 +42,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "A comprehensive guide to MOT testing, what inspectors check, and how to prepare your vehicle.",
       date: "October 12, 2025",
       category: "MOT Advice",
-      image: Blog2,
+      image: '/assets/Blog/2.jpg',
       readTime: "7 min read",
       slug: "mot-requirements",
     },
@@ -57,7 +52,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Prepare your vehicle for winter with our expert advice on seasonal maintenance and cold weather care.",
       date: "October 5, 2025",
       category: "Seasonal Care",
-      image: Blog3,
+      image: '/assets/Blog/3.jpg',
       readTime: "6 min read",
       slug: "winter-care",
     },
@@ -69,7 +64,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Learn about our DVSA-approved MOT testing and free retest policy for all vehicle types.",
       date: "May 2025",
       category: "Service Guide",
-      image: MOT,
+      image: '/assets/Blog/MOT.jpg',
       readTime: "4 min read",
       slug: "mot-testing",
     },
@@ -79,7 +74,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Discover how our interim car service keeps your vehicle in top shape with essential checks and oil changes.",
       date: "May 2025",
       category: "Service Guide",
-      image: FullServicesImg,
+      image: '/assets/Blog/Full_Services.jpg',
       readTime: "4 min read",
       slug: "interim-service",
     },
@@ -89,7 +84,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "A complete guide to full car servicing, including what’s covered and why it matters.",
       date: "May 2025",
       category: "Service Guide",
-      image: Air_Filter,
+      image: '/assets/Blog/Air_Filter.jpg',
       readTime: "5 min read",
       slug: "full-service",
     },
@@ -100,7 +95,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Ensure your car is fully checked and maintained with our detailed major service, including all critical systems.",
       date: "May 2025",
       category: "Service Guide",
-      image: Major,
+      image: '/assets/Blog/Major.jpg',
       readTime: "5 min read",
       slug: "major-service",
     },
@@ -110,7 +105,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Explore how our diagnostic tools identify problems before they become costly.",
       date: "May 2025",
       category: "Diagnostics",
-      image: DiagnosticsImg,
+      image: '/assets/Blog/Diagnostics.jpg',
       readTime: "5 min read",
       slug: "diagnostics",
     },
@@ -120,7 +115,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Learn when to replace your clutch and how our specialists ensure smooth performance.",
       date: "May 2025",
       category: "Repair",
-      image: Clutch,
+      image: '/assets/Blog/Clutch.jpg',
       readTime: "4 min read",
       slug: "clutch-replacement",
     },
@@ -130,7 +125,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Avoid expensive damage by replacing your timing chain or cambelt at the right time.",
       date: "May 2025",
       category: "Maintenance",
-      image: TimingChain,
+      image: '/assets/Blog/Timing-chain.jpg',
       readTime: "4 min read",
       slug: "timing-chain",
     },
@@ -140,7 +135,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Boost your car’s performance with expert turbo repair and replacement services.",
       date: "May 2025",
       category: "Performance",
-      image: Turbo,
+      image: '/assets/Blog/Turbo.jpg',
       readTime: "4 min read",
       slug: "turbo-replacement",
     },
@@ -150,7 +145,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "We offer full engine replacement and rebuild options with complete diagnostics.",
       date: "May 2025",
       category: "Engine Repair",
-      image: Engine,
+      image: '/assets/Blog/Engine.jpg',
       readTime: "5 min read",
       slug: "engine-replacement",
     },
@@ -160,7 +155,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Professional gearbox repair, rebuild, and replacement for all vehicle types.",
       date: "May 2025",
       category: "Transmission",
-      image: Gearbox,
+      image: '/assets/Blog/Gearbox.jpg',
       readTime: "5 min read",
       slug: "gearbox-transmission",
     },
@@ -170,7 +165,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Ensure engine safety with timely cambelt and water pump replacements.",
       date: "May 2025",
       category: "Maintenance",
-      image: TimingBelt,
+      image: '/assets/Blog/TimingBelt.jpg',
       readTime: "4 min read",
       slug: "cambelt-water-pump",
     },
@@ -180,7 +175,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Stay cool with our comprehensive air conditioning and climate control servicing.",
       date: "May 2025",
       category: "Comfort",
-      image: AC,
+      image: '/assets/Blog/AC.jpg',
       readTime: "4 min read",
       slug: "air-conditioning",
     },
@@ -190,7 +185,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Keep your exhaust system clean, compliant, and efficient with expert care.",
       date: "May 2025",
       category: "Performance",
-      image: Exhaust,
+      image: '/assets/Blog/Exhaust.jpg',
       readTime: "4 min read",
       slug: "exhaust-emissions",
     },
@@ -200,7 +195,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Quality brake and tyre replacements to keep your car safe and roadworthy.",
       date: "May 2025",
       category: "Safety",
-      image: Brakes,
+      image: '/assets/Blog/Brakes.jpg',
       readTime: "4 min read",
       slug: "tyres-brakes",
     },
@@ -210,7 +205,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Improve your vehicle handling and tyre life with precision 4-wheel alignment.",
       date: "May 2025",
       category: "Performance",
-      image: Wheel,
+      image: '/assets/Blog/Wheel.jpg',
       readTime: "4 min read",
       slug: "wheel-alignment",
     },
@@ -220,7 +215,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
         "Reliable vehicle recovery and roadside assistance available 24/7 in London.",
       date: "May 2025",
       category: "Recovery",
-      image: Vehicle_Recovery,
+      image: '/assets/Blog/Vehicle_Recovery.jpg',
       readTime: "3 min read",
       slug: "vehicle-recovery",
     },
@@ -232,6 +227,10 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
     )
     : blogPosts;
 
+  const handleClick = (slug: string) => {
+    navigate(`/blog/${slug}`); // Navigate to the article page
+  };
+
   return (
     <section id="blog" className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -240,7 +239,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
             <Card
               key={index}
               className="overflow-hidden hover:shadow-xl transition-all duration-300 group cursor-pointer"
-              onClick={() => onArticleClick?.(post.slug)}
+              onClick={() => handleClick(post.slug)}
             >
               <div className="relative overflow-hidden">
                 <ImageWithFallback
@@ -286,6 +285,7 @@ export function Blog({ onArticleClick, searchTerm }: BlogProps) {
           <Button
             variant="outline"
             className="border-black text-black hover:bg-gray-100"
+            onClick={() => navigate("/blog")}
           >
             View All Articles
           </Button>

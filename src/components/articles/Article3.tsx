@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import Image3 from '../../assets/Blog/3.jpg';
+import Image3 from '../../../public/assets/Blog/3.jpg';
 
 interface Article3Props {
   onBack: () => void;

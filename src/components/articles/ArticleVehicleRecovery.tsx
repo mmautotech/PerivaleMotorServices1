@@ -1,7 +1,7 @@
 import React from "react";
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import Vehicle_Recovery from '../../assets/Blog/Vehicle_Recovery.jpg';
+import Vehicle_Recovery from '../../../public/assets/Blog/Vehicle_Recovery.jpg';
 
 interface VehicleRecoveryProps {
     onBack: () => void; // back callback from App.tsx

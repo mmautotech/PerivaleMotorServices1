@@ -1,6 +1,6 @@
 import { ArticleLayout } from './ArticleLayout';
 import '../../declarations.d.ts';
-import InterimServiceImg from '../../assets/Blog/3.jpg'; // Replace with a proper interim service image
+import InterimServiceImg from '../../../public/assets/Blog/3.jpg'; // Replace with a proper interim service image
 
 interface ArticleInterimServiceProps {
     onBack: () => void;
